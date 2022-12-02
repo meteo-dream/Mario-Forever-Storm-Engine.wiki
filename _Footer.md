@@ -1,1 +1,1 @@
-If you have any question, feel free to ask them in [our Discord server](https://discord.gg/VwgV6GmwXv).
+If you have any question, feel free to ask in [our Discord server](https://discord.gg/VwgV6GmwXv).
