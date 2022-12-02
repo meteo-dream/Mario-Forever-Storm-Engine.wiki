@@ -38,4 +38,10 @@ where `<path>` is your work directory where Godot is located. If the work direct
 
 followed by a space and a `Ctrl + V` hotkey. (This hotkey will not work in pre-Windows 10 command line; instead, you must right click the title bar and select Edit \> Paste.) Press Enter.
 
-After a while, the Engine will be in your work directory in a separate folder. You can now open Godot Engine and, in Project Manager, search for a folder you've just cloned.
+After a while, the Engine will be in your work directory in a separate folder.
+
+You can now open Godot Engine. Click the import button shown in the screenshot and choose the **project.godot** file located in the root firectory of the engine.
+![image](https://user-images.githubusercontent.com/31435600/205281913-5a746b4f-eb15-405a-bd8c-7e8297ea9a65.png)
+
+Now you can double-click the imported project to open it. You will be greeted with the default main menu scene.
+![image](https://user-images.githubusercontent.com/31435600/205282745-f794da14-811d-457f-81e1-e84082fe8dbf.png)
