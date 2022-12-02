@@ -16,7 +16,7 @@ Let's start with checking your hardware compatibility.
 Now that you've checked that your computer is fully supporting Godot and Storm Engine, let's move on to installing required tools and programs. This page is primarily made for Windows users and those who are moving from Clickteam Fusion, so I'll try to explain stuff as much as possible.
 
 ## Requirements
-1. Download Godot Engine at <https://godotengine.org/download> or from steam.
+1. Download Godot Engine at <https://godotengine.org/download> or from Steam.
 - Make sure that the major version you're downloading is 3 (e.g. 3.5.1), as the engine is not compatible with Godot 4 yet.
 - Extract the EXE to a folder where you'll work in.
 2. Install Git: <https://git-scm.com/download/win>.
