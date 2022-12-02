@@ -30,7 +30,7 @@ Now, let's clone the fork to your computer. On your forked GitHub page of the En
 
 Open a command line: press `Win + R` and type `cmd`, then enter:
 
-    cd <path>
+    cd "<path>"
 
 where `<path>` is your work directory where Godot is located. If the work directory is on a different drive partition, you may need to enter the drive letter followed by a colon, e.g. `d:` . Now enter this to clone the Engine:
 
