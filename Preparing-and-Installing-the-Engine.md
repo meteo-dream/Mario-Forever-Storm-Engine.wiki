@@ -13,7 +13,7 @@ Let's start with checking your hardware compatibility.
 1. RAM: 4 GB
 1. Graphics Card: Any supporting OpenGL 3.3 with 2 GB of VRAM
 
-Now that you've checked that your computer is fully supporting Godot and Storm Engine, let's move on to installing required tools and programs. This page is primarily made for Windows users and those who are moving from Clickteam Fusion, so I'll try to explain stuff as much as possible.
+Now that you've checked that your computer is fully supporting Godot and Storm Engine, let's move on to installing required tools and programs. This page is primarily made for Windows users and those who are moving from Clickteam Fusion, so we'll try to explain stuff as much as possible.
 
 ## Requirements
 1. Download Godot Engine at <https://godotengine.org/download> or from Steam.
