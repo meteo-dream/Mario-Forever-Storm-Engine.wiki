@@ -42,7 +42,7 @@ After a while, the Engine will be in your work directory in a separate folder.
 
 Alternatively, you can use Github Desktop if you're not feeling comfortable with the command line.
 
-You can now open Godot Engine. Click the import button shown in the screenshot and choose the **project.godot** file located in the root firectory of the engine.
+You can now open Godot Engine. Click the import button shown in the screenshot and choose the **project.godot** file located in the root directory of the engine.
 ![image](https://user-images.githubusercontent.com/31435600/205281913-5a746b4f-eb15-405a-bd8c-7e8297ea9a65.png)
 
 Now you can double-click the imported project to open it. You will be greeted with the default main menu scene.
