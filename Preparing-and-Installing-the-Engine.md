@@ -28,6 +28,9 @@ First, create an account on GitHub if you don't have one and [fork the engine](h
 
 Now, let's clone the fork to your computer. On your forked GitHub page of the Engine, click a big green Code button. In popup, click a button with copy icon on the right side. The repo link is now in your clipboard.
 
+![image](https://user-images.githubusercontent.com/83157668/205422270-5b02a95a-767c-47c6-8029-41eb9b2510b6.png)
+
+----
 Open a command line: press `Win + R` and type `cmd`, then enter:
 
     cd "<path>"
@@ -42,8 +45,11 @@ After a while, the Engine will be in your work directory in a separate folder.
 
 Alternatively, you can use Github Desktop if you're not feeling comfortable with the command line.
 
+----
 You can now open Godot Engine. Click the import button shown in the screenshot and choose the **project.godot** file located in the root directory of the engine.
 ![image](https://user-images.githubusercontent.com/31435600/205281913-5a746b4f-eb15-405a-bd8c-7e8297ea9a65.png)
 
 Now you can double-click the imported project to open it. You will be greeted with the default main menu scene.
 ![image](https://user-images.githubusercontent.com/31435600/205282745-f794da14-811d-457f-81e1-e84082fe8dbf.png)
+
+Congratulations, you are ready to make levels now.
